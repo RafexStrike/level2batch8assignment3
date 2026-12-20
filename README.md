@@ -166,7 +166,7 @@ The query uses:
 
 ## Viva Video
 
-**Video Link:** 
+**Video Link:** https://youtu.be/YCYZ04kbJV4
 
 The video covers:
 
